@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="screen_margin">16dp</dimen>
+    <dimen name="row_height">72dp</dimen>
+</resources>

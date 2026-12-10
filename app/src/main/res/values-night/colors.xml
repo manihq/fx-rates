@@ -1,0 +1,11 @@
+<resources>
+    <color name="brand">#6CDBAC</color>
+    <color name="brand_on">#003826</color>
+    <color name="brand_container">#005138</color>
+    <color name="brand_on_container">#89F8C7</color>
+    <color name="trend_up">#5FD38A</color>
+    <color name="trend_down">#FF8A80</color>
+    <color name="status_live">#5FD38A</color>
+    <color name="status_offline">#FFB74D</color>
+    <color name="status_loading">#8A9490</color>
+</resources>

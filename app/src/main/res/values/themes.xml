@@ -1,0 +1,9 @@
+<resources>
+    <!-- DayNight: values-night/colors.xml supplies the dark palette, no theme duplication. -->
+    <style name="Theme.FxRates" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorOnPrimary">@color/brand_on</item>
+        <item name="colorPrimaryContainer">@color/brand_container</item>
+        <item name="colorOnPrimaryContainer">@color/brand_on_container</item>
+    </style>
+</resources>

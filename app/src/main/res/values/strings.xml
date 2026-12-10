@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">FX Rates</string>
+    <string name="title">Exchange rates</string>
+    <string name="amount_hint">Amount</string>
+    <string name="search_hint">Search currency</string>
+    <string name="base_hint">Tap any currency below to make it the base.</string>
+    <string name="invalid_amount">Enter a number, e.g. 1,250.50</string>
+    <string name="status_loading">Connecting…</string>
+    <string name="status_live">Live · checked %1$s · ECB rates of %2$s</string>
+    <string name="status_offline">Offline · retrying every 1.5 s</string>
+    <string name="status_offline_stale">Offline · showing rates checked at %1$s · retrying</string>
+    <string name="offline_no_data">Can\'t reach the rates service. Check your connection; the app keeps retrying.</string>
+    <string name="no_matches">No currency matches your search.</string>
+    <string name="trend_up">Rate went up</string>
+    <string name="trend_down">Rate went down</string>
+</resources>

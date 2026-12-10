@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two opposing arrows: exchange. Drawn in the adaptive icon's 72dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M34,44h32v-8l14,12 -14,12v-8h-32z" />
+    <path
+        android:fillColor="#B3FFFFFF"
+        android:pathData="M74,64h-32v-8l-14,12 14,12v-8h32z" />
+</vector>
