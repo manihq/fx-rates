@@ -10,6 +10,20 @@ reference rates, no API key).
   rates that went up ▲ or down ▼.
 - Light and dark theme, edge-to-edge, survives rotation and process death.
 
+<p>
+  <img src="docs/screenshots/01-rates.png" width="200" alt="Rates for 100 US dollars" />
+  <img src="docs/screenshots/03-base-inr.png" width="200" alt="Indian rupee as the base currency" />
+  <img src="docs/screenshots/04-live-updates.png" width="200" alt="Rates going up and down after a poll" />
+</p>
+<p>
+  <img src="docs/screenshots/02-search.png" width="200" alt="Searching for dollar currencies" />
+  <img src="docs/screenshots/05-offline.png" width="200" alt="Offline, showing the last rates" />
+  <img src="docs/screenshots/06-dark.png" width="200" alt="Dark theme" />
+</p>
+
+Screenshots are captured on an emulator by the [Android UI tests](.github/workflows/android-ui.yml) workflow,
+with scripted rates.
+
 ## Architecture
 
 ```
@@ -73,6 +87,20 @@ FrankfurterApi (IO) → RatesRepository (poll loop) → RatesViewModel (Default)
   request, invalid amounts, search, base switching cancelling the old loop, offline handling,
   trend arrows, polling stopping 5 s after the screen stops, saved-state restore.
 - `RatesParserTest`, `AmountParserTest`, `CurrencyCatalogTest`.
+
+### UI tests
+
+`./gradlew connectedDebugAndroidTest` (needs a device or emulator; no network: rates come from
+`ScriptedRatesApi`, injected through `ServiceLocator`).
+
+- `RatesScreenTest` (Espresso): live rates on launch, conversion as you type, decimal comma, invalid
+  amounts, search by code and name, tapping a currency to make it the base, offline with and without
+  data and recovery, trend arrows after a rate change, rotation keeping amount and base, and polling
+  stopping in the background.
+- `ScreenshotTour`: walks through the main states and saves the screenshots above.
+
+The [Android UI tests](.github/workflows/android-ui.yml) workflow runs both on an API 34 emulator and
+commits the screenshots to `docs/screenshots`.
 
 ## Build
 

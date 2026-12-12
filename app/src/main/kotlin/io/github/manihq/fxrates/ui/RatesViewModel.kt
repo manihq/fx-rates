@@ -9,7 +9,7 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import io.github.manihq.fxrates.core.AppDispatchers
 import io.github.manihq.fxrates.core.DefaultAppDispatchers
-import io.github.manihq.fxrates.data.FrankfurterApi
+import io.github.manihq.fxrates.core.ServiceLocator
 import io.github.manihq.fxrates.data.RatesRepository
 import io.github.manihq.fxrates.domain.AmountParser
 import io.github.manihq.fxrates.domain.CurrencyCatalog
@@ -188,7 +188,7 @@ class RatesViewModel(
                 val dispatchers = DefaultAppDispatchers
                 RatesViewModel(
                     savedState = createSavedStateHandle(),
-                    repository = RatesRepository(FrankfurterApi(dispatchers), dispatchers),
+                    repository = RatesRepository(ServiceLocator.ratesApi(dispatchers), dispatchers),
                     dispatchers = dispatchers,
                 )
             }
